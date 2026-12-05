@@ -1,0 +1,6 @@
+{
+  "name": "JATAYU Command Center",
+  "description": "Multi-satellite flood and building damage GIS command center powered by Google Maps satellite imagery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
